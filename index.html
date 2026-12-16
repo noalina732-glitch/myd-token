@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Dollar (MYD) | Ethereum ERC-20 token</title>
+<meta name="description" content="My Dollar (MYD) is a fixed-supply ERC-20 token on Ethereum with 6 decimals and a total supply of 1 trillion. Contract details and verified source code.">
+<link rel="icon" type="image/svg+xml" href="myd_logo_32.svg">
+<style>
+  :root {
+    --bg: #f7f8fb;
+    --surface: #ffffff;
+    --text: #151827;
+    --muted: #586078;
+    --line: #dde1ec;
+    --accent: #312e81;
+    --accent-2: #0d9488;
+    --link: #1f4fbf;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1220;
+      --surface: #171b2e;
+      --text: #eef0f8;
+      --muted: #a2a9c2;
+      --line: #2a3050;
+      --accent: #a5b4fc;
+      --accent-2: #2dd4bf;
+      --link: #8fb0ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  header { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 2rem; }
+  header img { width: 88px; height: 88px; flex: none; }
+  h1 { margin: 0; font-size: 2.25rem; line-height: 1.15; letter-spacing: -0.01em; }
+  .sub { margin: 0.25rem 0 0; color: var(--muted); }
+  p { margin: 0 0 1rem; max-width: 62ch; }
+  h2 { font-size: 1.15rem; margin: 2.5rem 0 0.75rem; }
+  dl {
+    margin: 0;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .row { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; padding: 0.85rem 1.1rem; }
+  .row + .row { border-top: 1px solid var(--line); }
+  dt { color: var(--muted); }
+  dd { margin: 0; overflow-wrap: anywhere; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; }
+  a { color: var(--link); text-underline-offset: 2px; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 2px; border-radius: 4px; }
+  button {
+    margin-left: 0.5rem;
+    padding: 0.2rem 0.6rem;
+    font: inherit;
+    font-size: 0.85rem;
+    color: var(--text);
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  button:hover { border-color: var(--accent-2); }
+  ul { padding-left: 1.2rem; margin: 0 0 1rem; max-width: 62ch; }
+  li { margin-bottom: 0.35rem; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+  @media (max-width: 34rem) {
+    .row { grid-template-columns: 1fr; gap: 0.15rem; }
+    h1 { font-size: 1.8rem; }
+    header img { width: 64px; height: 64px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="myd_logo_256.png" alt="My Dollar logo" width="88" height="88">
+    <div>
+      <h1>My Dollar (MYD)</h1>
+      <p class="sub">A fixed-supply ERC-20 token on Ethereum.</p>
+    </div>
+  </header>
+
+  <p>My Dollar is a standard ERC-20 token. The total supply of 1 trillion MYD was created once when the contract was deployed. The contract has no owner, minting, pausing, blacklist or fee functions, so the supply and rules cannot be changed.</p>
+
+  <h2>Token details</h2>
+  <dl>
+    <div class="row"><dt>Name</dt><dd>My Dollar</dd></div>
+    <div class="row"><dt>Symbol</dt><dd>MYD</dd></div>
+    <div class="row"><dt>Network</dt><dd>Ethereum Mainnet</dd></div>
+    <div class="row"><dt>Standard</dt><dd>ERC-20</dd></div>
+    <div class="row"><dt>Decimals</dt><dd>6</dd></div>
+    <div class="row"><dt>Total supply</dt><dd>1,000,000,000,000 MYD</dd></div>
+    <div class="row">
+      <dt>Contract address</dt>
+      <dd>
+        <code id="addr">0x5dc09e22C2Ef6255C2392ad0bF6f9AA4E035249f</code>
+        <button type="button" id="copy">Copy</button>
+      </dd>
+    </div>
+  </dl>
+
+  <h2>Verify it yourself</h2>
+  <ul>
+    <li><a href="https://etherscan.io/token/0x5dc09e22C2Ef6255C2392ad0bF6f9AA4E035249f">Token page on Etherscan</a></li>
+    <li><a href="https://etherscan.io/address/0x5dc09e22C2Ef6255C2392ad0bF6f9AA4E035249f#code">Verified source code</a></li>
+    <li><a href="https://etherscan.io/tx/0x312f2170212316cab46ea098e1e8ea17987279942d36ca2397e3eff7873a2cfa">Deployment transaction</a></li>
+  </ul>
+
+  <h2>Important information</h2>
+  <p>MYD is not backed by any asset and is not pegged to the US dollar or any other currency. Its price is set only by supply and demand. Always check the contract address above before interacting with any token named My Dollar.</p>
+
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:YOUR_EMAIL@YOUR_DOMAIN">NOALINA732@GMAIL.COM</a></p>
+
+  <footer>My Dollar (MYD). Information on this page is provided for reference only and is not financial advice.</footer>
+</main>
+
+<script>
+  document.getElementById('copy').addEventListener('click', function () {
+    var btn = this;
+    var text = document.getElementById('addr').textContent;
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(text).then(function () {
+        btn.textContent = 'Copied';
+        setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+      });
+    }
+  });
+</script>
+</body>
+</html>
